@@ -1,3 +1,3 @@
-function fun(dataid){
-  console.log("data",dataid);
-}
+
+
+const add=()=>"hello"
