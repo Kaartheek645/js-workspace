@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+  <body>
+      <script >
+        // function getdata(data,callback){
+        //   return new Promise((resolve,reject) => {
+        //     setTimeout(() =>{
+        //       console.log("data",data);
+        //       if(callback){
+        //         getdata();
+        //       }
+        //     },10000);
+        //   });
+        // }
+        // function func(data,callback)
+        // {
+        //   setTimeout(() => {
+        //     console.log("data",data);
+        //     if(callback){
+        //       func();
+        //     }
+        //   },2000);
+        // }
+
+        function func(data,getNewData){
+          return new Promise((resolve,reject) => {
+            setTimeout(() => {
+              console.log("I am a promise");
+              resolve("successfully");
+              if(getNewData){
+                func();
+              }
+            },5000)
+          })
+        }
+        let promise = 
+        promise.then((res) =>{
+          console.log("executed",res);
+        })
+      </script>
+  </body>
+</html>
