@@ -1,13 +1,20 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+// require('dotenv').config();
+import dotenv from 'dotenv'
+import path from 'path'
 
-/**
- * Read environment variables from file.
- * https://github.com/motdotla/dotenv
- */
+// dotenv.config({ path: path.resolve(__dirname, 'Test_data/.env') });
+ dotenv.config({ path: path.resolve(__dirname, '..', 'Test_data/.env') });
+
+// Read environment variables from file.
+// https://github.com/motdotla/dotenv
+ 
 // import dotenv from 'dotenv';
 // import path from 'path';
-// dotenv.config({ path: path.resolve(__dirname, '.env') });
+// dotenv.config({path:'env/.env.local'});
+
+
 
 /**
  * @see https://playwright.dev/docs/test-configuration
@@ -19,7 +26,8 @@ export default defineConfig({
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
-  retries: process.env.CI ? 2 : 0,
+  // retries: process.env.CI ? 2 : 0,
+  // retries:1,
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
@@ -31,13 +39,20 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+
   },
 
   /* Configure projects for major browsers */
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'],
+        // viewport:{width:1366,height:728},
+        // screenshot:'on',
+        // video:'on',
+        trace:'on'
+      },
+      
     },
 
     {
@@ -77,5 +92,6 @@ export default defineConfig({
   //   url: 'http://localhost:3000',
   //   reuseExistingServer: !process.env.CI,
   // },
+  
 });
 

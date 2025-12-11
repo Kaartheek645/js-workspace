@@ -1,0 +1,247 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - region "Notifications (F8)":
+      - list
+    - generic [ref=e5]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Syncoffice" [ref=e10] [cursor=pointer]:
+            - /url: /dashboardui
+            - generic [ref=e11]:
+              - img [ref=e13]
+              - generic [ref=e14]: Syncoffice
+          - list [ref=e15]:
+            - listitem [ref=e16]:
+              - button "Syncoffice EduPro Based License" [ref=e17] [cursor=pointer]:
+                - img [ref=e18]
+                - generic [ref=e21]:
+                  - generic [ref=e23]: Syncoffice
+                  - generic [ref=e25]: EduPro Based License
+                - img [ref=e27]
+        - generic [ref=e30]:
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - button "Dashboard" [ref=e34] [cursor=pointer]:
+                - img [ref=e35]
+                - generic [ref=e40]: Dashboard
+                - img [ref=e41]
+          - list [ref=e44]:
+            - listitem [ref=e45]:
+              - link "Team Directory" [ref=e46] [cursor=pointer]:
+                - /url: /dashboardui/teamDirectory
+                - img [ref=e47]
+                - generic [ref=e52]: Team Directory
+          - list [ref=e54]:
+            - listitem [ref=e55]:
+              - link "Reports" [ref=e56] [cursor=pointer]:
+                - /url: /masterui/reports/favorites
+                - img [ref=e57]
+                - generic [ref=e60]: Reports
+          - list [ref=e62]:
+            - listitem [ref=e63]:
+              - button "Audit Logs" [ref=e64] [cursor=pointer]:
+                - img [ref=e65]
+                - generic [ref=e70]: Audit Logs
+                - img [ref=e71]
+          - list [ref=e74]:
+            - listitem [ref=e75]:
+              - button "Integrations Hub" [ref=e76] [cursor=pointer]:
+                - img [ref=e77]
+                - generic [ref=e80]: Integrations Hub
+                - img [ref=e81]
+          - list [ref=e84]:
+            - listitem [ref=e85]:
+              - button "Settings" [ref=e86] [cursor=pointer]:
+                - img [ref=e87]
+                - generic [ref=e89]: Settings
+                - img [ref=e90]
+          - list [ref=e93]:
+            - listitem [ref=e94]:
+              - button "Master" [expanded] [ref=e95] [cursor=pointer]:
+                - img [ref=e96]
+                - generic [ref=e98]: Master
+                - img [ref=e99]
+              - list [ref=e102]:
+                - listitem [ref=e103]:
+                  - link "Company" [ref=e104] [cursor=pointer]:
+                    - /url: /masterui/company?company_status=1
+                    - img [ref=e105]
+                    - text: Company
+                - listitem [ref=e108]:
+                  - link "Company Location" [ref=e109] [cursor=pointer]:
+                    - /url: /masterui/companyLocation?status=1
+                    - img [ref=e110]
+                    - text: Company Location
+                - listitem [ref=e112]:
+                  - link "Employee Master" [ref=e113] [cursor=pointer]:
+                    - /url: /masterui/employees?status=1
+                    - img [ref=e114]
+                    - text: Employee Master
+                - listitem [ref=e117]:
+                  - link "Bank Details" [ref=e118] [cursor=pointer]:
+                    - /url: /masterui/bankDetails?status=1
+                    - img [ref=e119]
+                    - text: Bank Details
+                - listitem [ref=e121]:
+                  - link "Guest Master" [ref=e122] [cursor=pointer]:
+                    - /url: /masterui/guestUsers?status=1
+                    - img [ref=e123]
+                    - text: Guest Master
+                - listitem [ref=e127]:
+                  - link "Client Master" [ref=e128] [cursor=pointer]:
+                    - /url: /masterui/clients?status=1
+                    - img [ref=e129]
+                    - text: Client Master
+                - listitem [ref=e133]:
+                  - link "Client Locations" [ref=e134] [cursor=pointer]:
+                    - /url: /masterui/clientLocation?status=1
+                    - img [ref=e135]
+                    - text: Client Locations
+                - listitem [ref=e138]:
+                  - link "Client Staff" [ref=e139] [cursor=pointer]:
+                    - /url: /masterui/clientStaff?status=1
+                    - img [ref=e140]
+                    - text: Client Staff
+          - list [ref=e146]:
+            - listitem [ref=e147]:
+              - button "Leads" [ref=e148] [cursor=pointer]:
+                - img [ref=e149]
+                - generic [ref=e153]: Leads
+                - img [ref=e154]
+          - list [ref=e157]:
+            - listitem [ref=e158]:
+              - button "Cloud" [ref=e159] [cursor=pointer]:
+                - img [ref=e160]
+                - generic [ref=e163]: Cloud
+                - img [ref=e164]
+        - button "Toggle Sidebar" [ref=e167] [cursor=pointer]:
+          - img [ref=e168]
+          - generic [ref=e170]: Toggle Sidebar
+        - button "Toggle Sidebar" [ref=e171]
+      - main [ref=e172]:
+        - generic [ref=e173]:
+          - generic [ref=e176]:
+            - heading "Master" [level=1] [ref=e178]
+            - button "kR" [ref=e181]:
+              - generic [ref=e183] [cursor=pointer]: kR
+          - generic [ref=e187]:
+            - generic [ref=e190]:
+              - generic [ref=e192]: Company
+              - generic [ref=e194]:
+                - link "Back" [ref=e196]:
+                  - /url: /masterui/company?company_status=1
+                  - button [ref=e197] [cursor=pointer]:
+                    - img [ref=e198]
+                - link "Log" [ref=e201]:
+                  - /url: ""
+                  - button [disabled]:
+                    - img
+                - link "Add" [ref=e203]:
+                  - /url: ""
+                  - button [disabled]:
+                    - img
+            - generic [ref=e207]:
+              - generic "Add Company" [ref=e209]:
+                - generic [ref=e210]: Add Company
+              - generic [ref=e211]:
+                - generic [ref=e212]:
+                  - img [ref=e215]
+                  - generic [ref=e218]: "2"
+                - generic [ref=e219]: Location Info
+                - generic [ref=e220]:
+                  - generic [ref=e222]:
+                    - generic [ref=e223]:
+                      - generic [ref=e224]:
+                        - text: Location Name
+                        - generic [ref=e225]: "*"
+                      - textbox "Enter Location Name..." [ref=e229]: Lake Aronfort
+                    - generic [ref=e230]:
+                      - generic [ref=e231]:
+                        - text: Location Code
+                        - generic [ref=e232]: "*"
+                      - textbox "Enter Location Code..." [ref=e236]: Howle
+                    - generic [ref=e237]:
+                      - generic [ref=e238]:
+                        - text: Building/Street
+                        - generic [ref=e239]: "*"
+                      - textbox "Building/Street *" [ref=e240]:
+                        - /placeholder: Enter Building/Street...
+                        - text: Kevon Harbors
+                    - generic [ref=e241]:
+                      - generic [ref=e242]: Area
+                      - textbox "Area" [ref=e243]:
+                        - /placeholder: Enter Area...
+                    - generic [ref=e244]:
+                      - generic [ref=e245]:
+                        - text: Pincode
+                        - generic [ref=e246]: "*"
+                      - textbox "Pincode *" [ref=e247]:
+                        - /placeholder: Enter Pincode...
+                        - text: "560001"
+                    - generic [ref=e248]:
+                      - generic [ref=e249]:
+                        - text: City
+                        - generic [ref=e250]: "*"
+                      - textbox "City *" [ref=e251]:
+                        - /placeholder: Enter City...
+                        - text: Bangalore North
+                    - generic [ref=e252]:
+                      - generic [ref=e253]:
+                        - text: State
+                        - generic [ref=e254]: "*"
+                      - textbox "State *" [ref=e255]:
+                        - /placeholder: Enter State...
+                        - text: Karnataka
+                    - generic [ref=e256]:
+                      - generic [ref=e257]:
+                        - text: Country
+                        - generic [ref=e258]: "*"
+                      - textbox "Country *" [ref=e259]:
+                        - /placeholder: Enter Country...
+                        - text: India
+                    - generic [ref=e260]:
+                      - generic [ref=e261]: STD
+                      - spinbutton "STD" [ref=e262]
+                    - generic [ref=e263]:
+                      - generic [ref=e264]: Landline Number
+                      - spinbutton "Landline Number" [ref=e265]
+                    - generic [ref=e266]:
+                      - generic [ref=e267]:
+                        - text: Currency
+                        - generic [ref=e268]: "*"
+                      - combobox "Currency *" [ref=e269] [cursor=pointer]:
+                        - generic [ref=e271]: Select Currency...
+                        - img [ref=e272]
+                    - generic [ref=e275]:
+                      - generic [ref=e276]:
+                        - text: Contact person
+                        - generic [ref=e277]: "*"
+                      - combobox "Contact person *" [ref=e278] [cursor=pointer]:
+                        - generic [ref=e280]: Select Contact Person
+                        - img [ref=e281]
+                    - generic [ref=e284]:
+                      - generic [ref=e285]:
+                        - text: Mobile Number
+                        - generic [ref=e286]: "*"
+                      - generic [ref=e287]:
+                        - combobox [disabled]:
+                          - text: 🇮🇳 +91
+                          - img
+                        - textbox "Mobile Number *" [disabled]:
+                          - /placeholder: Enter Mobile Number...
+                    - generic [ref=e288]:
+                      - generic [ref=e289]:
+                        - text: Email
+                        - generic [ref=e290]: "*"
+                      - textbox "Email *" [disabled]:
+                        - /placeholder: Enter Email...
+                  - generic [ref=e291]:
+                    - button "Previous" [ref=e293] [cursor=pointer]
+                    - generic [ref=e294]:
+                      - button "Cancel" [ref=e295] [cursor=pointer]
+                      - button "Save" [ref=e296] [cursor=pointer]
+  - alert [ref=e297]: Syncoffice | Master
+```

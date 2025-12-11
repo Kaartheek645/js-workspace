@@ -1,3 +1,11 @@
+function fun(dataid){
+  console.log("data",dataid);
+}
+
+// const add=(fun)=>fun(69);
+// let a = add();
 
 
-const add=()=>"hello"
+console.log(fun);
+
+
